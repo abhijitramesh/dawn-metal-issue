@@ -1,0 +1,18 @@
+1,2c1,2
+< ; ModuleID = '/tmp/metal_test/msl_default.metal'
+< source_filename = "/tmp/metal_test/msl_default.metal"
+---
+> ; ModuleID = '/tmp/metal_test/msl_noinline_storeval.metal'
+> source_filename = "/tmp/metal_test/msl_noinline_storeval.metal"
+14c14
+< ; Function Attrs: mustprogress nofree nosync nounwind readnone willreturn
+---
+> ; Function Attrs: mustprogress nofree noinline nosync nounwind readnone willreturn
+573c573
+< attributes #0 = { mustprogress nofree nosync nounwind readnone willreturn "approx-func-fp-math"="true" "frame-pointer"="all" "min-legal-vector-width"="0" "no-builtins" "no-infs-fp-math"="true" "no-nans-fp-math"="true" "no-signed-zeros-fp-math"="true" "no-trapping-math"="true" "stack-protector-buffer-size"="8" "unsafe-fp-math"="true" }
+---
+> attributes #0 = { mustprogress nofree noinline nosync nounwind readnone willreturn "approx-func-fp-math"="true" "frame-pointer"="all" "min-legal-vector-width"="0" "no-builtins" "no-infs-fp-math"="true" "no-nans-fp-math"="true" "no-signed-zeros-fp-math"="true" "no-trapping-math"="true" "stack-protector-buffer-size"="8" "unsafe-fp-math"="true" }
+618c618
+< !27 = !{!"/private/tmp/metal_test/msl_default.metal"}
+---
+> !27 = !{!"/private/tmp/metal_test/msl_noinline_storeval.metal"}
